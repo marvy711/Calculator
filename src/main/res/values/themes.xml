@@ -1,0 +1,38 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MyApplication" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+    </style>
+
+    <style name="Theme.MyApplication" parent="Base.Theme.MyApplication" />
+
+    <!-- Calculator Button Style definitions -->
+    <style name="CalcButton" parent="Widget.Material3.Button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">6dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:textSize">26sp</item>
+        <item name="cornerRadius">24dp</item>
+    </style>
+
+    <style name="CalcButton.Number">
+        <item name="backgroundTint">@color/btn_number</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="CalcButton.Operator">
+        <item name="backgroundTint">@color/btn_operator</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="CalcButton.Utility">
+        <item name="backgroundTint">@color/btn_utility</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+</resources>
